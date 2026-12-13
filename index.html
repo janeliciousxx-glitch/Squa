@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Janel Mondejar's digital portfolio — a collection of learning outputs, infographics, projects, and reflections." />
+  <meta name="theme-color" content="#f7c5d8" />
+  <title>Janel Mondejar | Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-ribbon"><span>✦</span> A little space for big ideas <span>✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Janel's portfolio home"><span class="brand-mark">J</span><span>JANEL <i>MONDEJAR</i></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#portfolio">My Outputs</a>
+      <a class="nav-link" href="#reflection">Reflection</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#portfolio">Explore portfolio <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> DIGITAL PORTFOLIO · BIT-CT</p>
+        <h1>Learning, creating<br> & <em>growing</em> along<br>the way.</h1>
+        <p class="hero-intro">Hello! I'm <strong>Janel Mondejar</strong>, a Computer Technology student. This is my little corner on the internet where I share my outputs, projects, and learning experiences.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#portfolio">View my works <span>↗</span></a><a class="text-link" href="#about">Get to know me <span>→</span></a></div>
+        <div class="hero-note"><span class="note-star">✳</span><span>Curious mind. Creative hands.<br><b>Always learning something new.</b></span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative pink portfolio illustration">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div><div class="spark spark-c">✳</div>
+        <div class="art-card back-card"><span>MY JOURNEY</span><div class="back-lines"></div><div class="back-lines short"></div><div class="back-stamp">✿</div></div>
+        <div class="art-card front-card"><div class="portrait-circle"><div class="portrait-head"></div><div class="portrait-body"></div><span class="portrait-flower">✿</span></div><p class="art-name">Janel<br><i>Mondejar</i></p><span class="art-course">BIT · COMPUTER TECHNOLOGY</span></div>
+        <div class="floating-tag">♡ made with curiosity</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="intro-strip"><p>COLLECTING MOMENTS, <b>SKILLS</b> & SMALL WINS.</p><span>✦</span><p>ONE OUTPUT AT A TIME.</p><span>✦</span><p>MADE BY JANEL.</p></section>
+
+    <section class="about section-wrap" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / A LITTLE INTRODUCTION</p><h2>Behind the <em>portfolio.</em></h2></div>
+      <div class="about-grid">
+        <div class="about-quote"><span class="quote-mark">“</span><p>Every activity is a chance to learn, improve, and discover what I can do.</p><span class="quote-sign">— Janel</span><div class="quote-flower">✿</div></div>
+        <div class="about-details"><p class="body-copy">I am currently studying Bachelor of Industrial Technology major in Computer Technology (BIT-CT) at Cebu Technological University. I created this portfolio to organize and showcase the outputs I make throughout my learning journey.</p><p class="body-copy">I enjoy exploring technology, improving my skills, and learning through hands-on activities. This portfolio will continue to grow as I gain more knowledge and experience.</p>
+          <div class="info-pills"><span>✦ Computer Technology</span><span>✦ Student Portfolio</span><span>✦ Lifelong Learner</span></div>
+          <div class="education-card"><div class="edu-icon">✧</div><div><small>CURRENT PROGRAM</small><b>Bachelor of Industrial Technology</b><span>Major in Computer Technology · CTU</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-section" id="portfolio">
+      <div class="section-wrap">
+        <div class="portfolio-top"><div class="section-heading"><p class="eyebrow">02 / THE THINGS I'VE MADE</p><h2>My creative <em>space.</em></h2><p class="section-subtitle">A collection of class outputs, infographics, activities, and projects.</p></div><button class="button button-outline" id="manageToggle" type="button">＋ Manage outputs</button></div>
+        <div class="manage-panel" id="managePanel" hidden>
+          <div class="manage-heading"><div><span class="manage-kicker">OWNER WORKSPACE</span><h3>Add a new output</h3><p>Choose an image, add its details, then save it to this browser.</p></div><span class="lock-icon">♡</span></div>
+          <form id="outputForm" class="output-form">
+            <label class="upload-drop" for="imageInput"><span class="upload-icon">↥</span><b>Choose an infographic or output image</b><small>PNG, JPG, WEBP · up to 5 MB</small><span class="file-name" id="fileName">No file selected</span></label>
+            <input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp" required hidden>
+            <div class="form-fields"><label>Output title<input id="outputTitle" type="text" maxlength="80" placeholder="e.g. Cybersecurity Awareness" required></label><label>Subject / category<select id="outputCategory"><option>Infographics</option><option>Communication</option><option>NSTP</option><option>Science, Technology & Society</option><option>Computer Technology</option><option>Projects</option><option>Other Activities</option></select></label><label class="full-field">Short description<textarea id="outputDescription" rows="3" maxlength="240" placeholder="What is this output about?"></textarea></label><div class="form-actions"><button class="button button-dark" type="submit">Save output <span>↗</span></button><span class="form-status" id="formStatus" role="status"></span></div></div>
+          </form>
+          <p class="local-warning">Note: this starter version saves uploads only in this browser on this device. It does not sync uploads to other visitors or devices. Do not treat this page's owner controls as secure authentication.</p>
+        </div>
+        <div class="filter-row"><div class="filters" id="filters"><button class="filter active" data-filter="All">All works <span id="allCount">0</span></button><button class="filter" data-filter="Infographics">Infographics</button><button class="filter" data-filter="Activities">Activities</button><button class="filter" data-filter="Projects">Projects</button></div><span class="work-count" id="workCount">0 OUTPUTS</span></div>
+        <div class="output-grid" id="outputGrid"><div class="empty-state" id="emptyState"><div class="empty-illustration"><span>✿</span><i>✧</i></div><h3>Your gallery starts here.</h3><p>Your infographic designs and class outputs will appear here. Open <b>Manage outputs</b> to add your first work.</p><button class="text-link" id="emptyManage">Add your first output <span>→</span></button></div></div>
+      </div>
+    </section>
+
+    <section class="reflection section-wrap" id="reflection">
+      <div class="reflection-art"><div class="reflection-circle"><span>✦</span><b>GROW<br>THROUGH<br>LEARNING</b><small>JANEL'S NOTES</small></div><div class="reflection-doodle">✿</div></div>
+      <div class="reflection-copy"><p class="eyebrow">03 / THOUGHTS & TAKEAWAYS</p><h2>More than just<br><em>requirements.</em></h2><p class="body-copy">Every output represents time, effort, and lessons learned. Some activities challenge me, while others help me discover new interests and strengths. I see each experience as a step toward becoming more confident and capable.</p><p class="body-copy">As I continue my journey in Computer Technology, I hope to keep improving, stay open to new ideas, and use what I learn in meaningful ways.</p><div class="signature">Keep learning, keep blooming. <span>♡</span></div></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="contact-inner"><p class="eyebrow">04 / LET'S CONNECT</p><h2>Thanks for stopping<br>by <em>my space.</em></h2><p>This portfolio is a work in progress, just like me. Thank you for taking the time to explore it!</p><a class="button button-light" href="#home">Back to top ↑</a><div class="contact-flower">✿</div></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">J</span><span>JANEL <i>MONDEJAR</i></span></a><span>© <span id="year"></span> Janel Mondejar · Digital Portfolio</span><span>DESIGNED WITH ♡ & CURIOSITY</span></footer>
+
+  <dialog class="preview-dialog" id="previewDialog"><button class="dialog-close" id="closePreview" aria-label="Close preview">×</button><img id="previewImage" alt="Selected portfolio output"><div class="preview-info"><span id="previewCategory"></span><h3 id="previewTitle"></h3><p id="previewDescription"></p></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
